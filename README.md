@@ -1,0 +1,1 @@
+Axios is a promise-based HTTP client used in JavaScript to make API requests from the browser or Node.js. It simplifies sending asynchronous requests and handling responses compared to the traditional fetch API.
